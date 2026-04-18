@@ -1,0 +1,17 @@
+{
+  "projects": {
+    "default": "flowers-korea",
+    "y": "flowers-korea",
+    "flowers-korea": "flowers-korea"
+  },
+  "targets": {
+    "flowers-korea": {
+      "hosting": {
+        "dev": [
+          "flowers-korea"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
